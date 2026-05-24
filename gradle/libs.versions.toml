@@ -1,0 +1,24 @@
+[versions]
+commonsText = "1.15.0"
+kotest = "6.1.11"
+kotlin = "2.3.21"
+kotlinLogging = "8.0.03"
+kotlinxSerializationJson = "1.11.0"
+ktlint = "14.2.0"
+logbackClassic = "1.5.32"
+mockk = "1.14.9"
+okhttp = "5.3.2"
+
+[libraries]
+commons-text = { module = "org.apache.commons:commons-text", version.ref = "commonsText" }
+kotest-assertions-core = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
+kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+kotlin-logging = { module = "io.github.oshai:kotlin-logging", version.ref = "kotlinLogging" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logbackClassic" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+
+[plugins]
+jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint" }
